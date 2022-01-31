@@ -1,6 +1,6 @@
 
 <p align="center">
-The application navigates to the Home Screen of the Application, where the user have the options either to register or to login
+The application navigates to the Home Screen of the Application, where the user have the options to register and login
 </p>
 
 <p align="center">
