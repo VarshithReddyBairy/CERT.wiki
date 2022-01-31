@@ -45,7 +45,7 @@
 </p>
 
 <p align="left-justified">
-6. The application navigates the user to the 'Create Report' screen. Here we can see all the necessary UI elements for creating a report.
+6. The application navigates the user to the 'Create Report' screen. Here the user needs to fill all the details regarding the incident.
 </p>
 
 <p align="center">
