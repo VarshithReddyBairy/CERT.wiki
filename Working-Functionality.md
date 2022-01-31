@@ -44,7 +44,7 @@
   <img class="center" src="https://github.com/VarshithReddyBairy/CERT/blob/main/assets/CERT%20VolunteerDashBoardPage.png" "321px"  height="694.5px">
 </p>
 
-<p align="center">
+<p align="left-justified">
 6. The application navigates the user to the 'Create Report' screen. Here we can see all the necessary UI elements for creating a report.
 </p>
 
