@@ -1,4 +1,4 @@
-<h1 align="center"> Working Functionality of the Application </h1>
+
 
 
 <p align="center">
