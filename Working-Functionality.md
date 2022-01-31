@@ -27,3 +27,27 @@
 <p align="center">
   <img class="center" src="https://github.com/VarshithReddyBairy/CERT/blob/main/assets/CERT%20RegPage02.png" "321px"  height="694.5px">
 </p>
+
+<p align="center">
+4. Upon successful registration, the app navigates to the login screen
+</p>
+
+<p align="center">
+  <img class="center" src="https://github.com/VarshithReddyBairy/CERT/blob/main/assets/CERT%20LoginPage%20.png" "321px"  height="694.5px">
+</p>
+
+<p align="left-justified">
+5. Upon successful authentication of the user, the app navigates the user to the volunteer dashboard. The user need to click on 'Create Report' button to create a report of the incident happened.
+</p>
+
+<p align="center">
+  <img class="center" src="https://github.com/VarshithReddyBairy/CERT/blob/main/assets/CERT%20VolunteerDashBoardPage.png" "321px"  height="694.5px">
+</p>
+
+<p align="center">
+6. The application navigates the user to the 'Create Report' screen. Here we can see all the necessary UI elements for creating a report.
+</p>
+
+<p align="center">
+  <img class="center" src="https://github.com/VarshithReddyBairy/CERT/blob/main/assets/CERT%20ReportPage01.png" "321px"  height="694.5px">
+</p>
