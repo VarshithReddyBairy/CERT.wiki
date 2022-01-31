@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img class="center" src="https://github.com/VarshithReddyBairy/CERT/blob/main/assets/CERT%20LaunchScreen.png" width="642px"  height="1389px">
+  <img class="center" src="https://github.com/VarshithReddyBairy/CERT/blob/main/assets/CERT%20LaunchScreen.png" width="321px"  height="694.5px">
 </p>
 
 <p align="center">
@@ -14,6 +14,6 @@
 </p>
 
 <p align="center">
-  <img class="center" src="https://github.com/VarshithReddyBairy/CERT/blob/main/assets/CERT%20HomeScreen.png" width="642px"  height="1389px">
+  <img class="center" src="https://github.com/VarshithReddyBairy/CERT/blob/main/assets/CERT%20HomeScreen.png" width="321px"  height="694.5px">
 </p>
 
