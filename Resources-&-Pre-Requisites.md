@@ -1,4 +1,4 @@
-### Following are the resources used in building this application
+ Following are the resources used in building this application
 
 ## 1. Resources
 
