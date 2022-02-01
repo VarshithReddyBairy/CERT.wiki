@@ -1,4 +1,4 @@
-### Contents
+# Contents
 ---
 1. [Introduction](https://github.com/VarshithReddyBairy/CERT/wiki/Introduction)
 2. [Pre-Requisites](https://github.com/VarshithReddyBairy/CERT/wiki/Resources-&-PreRequisites)
