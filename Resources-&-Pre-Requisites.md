@@ -1,5 +1,6 @@
 ### Following are the resources used in building this application
 
+## 1. Resources
 
 **1. Programming Langauge**
 - Swift
@@ -23,4 +24,12 @@
 **7. FrameWorks**
 - Google FireBase (Backend Database)
 - PhotosUI
+
+## 2. Pre-Requisites
+
+1. Xcode 13 or Higher
+2. MacBook
+3. HomeBrew Package Manager
+4. CocoaPods
+5. Google Firebase Database
 
