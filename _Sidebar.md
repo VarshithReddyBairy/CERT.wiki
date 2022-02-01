@@ -1,7 +1,7 @@
 1. [Introduction](https://github.com/VarshithReddyBairy/CERT/wiki/Introduction)
 2. [Pre-Requisites](https://github.com/VarshithReddyBairy/CERT/wiki/Resources-&-PreRequisites)
 3. [Design Resources](https://github.com/VarshithReddyBairy/CERT/wiki/Design-Files-and-Prototypes)
-   - 3.1 [Prototypes]()
+   - 3.1 [Prototypes](https://github.com/VarshithReddyBairy/CERT/wiki/Prototypes)
      - 1. [Home and Login design](https://github.com/VarshithReddyBairy/CERT/wiki/Home-and-Login-Page-Designs)
      - 2. [Home Screen Design](https://github.com/VarshithReddyBairy/CERT/wiki/Home-Page-Design)
      - 3. [Login Screen Design](https://github.com/VarshithReddyBairy/CERT/wiki/Login-Page-Design)
